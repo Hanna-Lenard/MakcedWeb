@@ -1,31 +1,350 @@
 ---
+import { Picture } from 'astro:assets';
+import cloudStorePanel from '../../assets/aboutmakced/Panel de tienda en la nube.png';
 ---
+
 <!-- Conoce Makced Section -->
-<section aria-labelledby="about-title" class="mk-section">
+<section aria-labelledby="about-title" class="mk-section about-section">
 	<div class="mk-shell">
 		<div class="mk-shelf" aria-hidden="true"></div>
 
-		<div class="mt-10 grid gap-8 sm:mt-12 lg:grid-cols-2 lg:items-center lg:gap-16">
-			<div>
-				<h2
-					id="about-title"
-					class="text-balance font-display text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-text-primary sm:text-4xl lg:text-5xl"
-				>
-					Conoce Makced
-				</h2>
-				<p class="mt-4 max-w-xl text-lg leading-relaxed text-text-secondary">
-					Tecnología enterprise simplificada. Código invisible. Foco absoluto en marketing y ventas.
-				</p>
+		<header class="mt-10 max-w-3xl sm:mt-12">
+			<h2
+				id="about-title"
+				class="text-balance font-display text-3xl font-bold leading-[1.08] tracking-[-0.03em] text-text-primary sm:text-4xl lg:text-5xl"
+			>
+				Conoce Makced: El ecosistema E-commerce Zero-Code.
+			</h2>
+			<p class="mt-5 text-lg leading-relaxed text-text-secondary sm:text-xl">
+				Somos la plataforma diseñada para eliminar la ficción técnica
+			</p>
+		</header>
+
+		<div class="mt-12 grid items-center gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-12">
+			<!-- Texto primero; la ilustración acompaña debajo en móvil y a la derecha en escritorio. -->
+			<div class="about-copy min-w-0 divide-y divide-border-color/70 lg:col-span-7">
+				<article class="about-block py-7 sm:py-8">
+					<div class="about-block-row">
+						<span class="about-tile about-tile--mint" aria-hidden="true">
+							<svg
+								class="about-tile-icon"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.6"
+								viewBox="0 0 24 24"
+							>
+								<path stroke-linecap="round" d="M4 7h9M17 7h3M4 17h3M11 17h9"></path>
+								<circle cx="15" cy="7" r="2"></circle>
+								<circle cx="9" cy="17" r="2"></circle>
+							</svg>
+						</span>
+						<div class="about-block-body">
+							<h3
+								class="font-display text-[1.3125rem] font-bold leading-snug tracking-[-0.01em] text-text-primary sm:text-[1.375rem] lg:text-2xl"
+							>
+								Tecnología Enterprise
+							</h3>
+							<p class="mt-1.5 max-w-xl text-[1.0625rem] leading-relaxed text-text-secondary">
+								Arquitectura de grado corporativo simplificada en botones e interruptores intuitivos.
+							</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="about-block py-7 sm:py-8">
+					<div class="about-block-row">
+						<span class="about-tile about-tile--violet" aria-hidden="true">
+							<svg
+								class="about-tile-icon"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.6"
+								viewBox="0 0 24 24"
+							>
+								<rect x="3.5" y="4" width="17" height="6" rx="1.5"></rect>
+								<rect x="3.5" y="14" width="17" height="6" rx="1.5"></rect>
+								<path stroke-linecap="round" d="M7 7h.01M7 17h.01"></path>
+							</svg>
+						</span>
+						<div class="about-block-body">
+							<h3
+								class="font-display text-[1.3125rem] font-bold leading-snug tracking-[-0.01em] text-text-primary sm:text-[1.375rem] lg:text-2xl"
+							>
+								Código Invisible
+							</h3>
+							<p class="mt-1.5 max-w-xl text-[1.0625rem] leading-relaxed text-text-secondary">
+								Servidores, bases de datos y seguridad operan en segundo plano.
+							</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="about-block py-7 sm:py-8">
+					<div class="about-block-row">
+						<span class="about-tile about-tile--amber" aria-hidden="true">
+							<svg
+								class="about-tile-icon"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.6"
+								viewBox="0 0 24 24"
+							>
+								<circle cx="12" cy="12" r="8.5"></circle>
+								<circle cx="12" cy="12" r="4.5"></circle>
+								<circle cx="12" cy="12" r="1"></circle>
+							</svg>
+						</span>
+						<div class="about-block-body">
+							<h3
+								class="font-display text-[1.3125rem] font-bold leading-snug tracking-[-0.01em] text-text-primary sm:text-[1.375rem] lg:text-2xl"
+							>
+								Foco Absoluto
+							</h3>
+							<p class="mt-1.5 max-w-xl text-[1.0625rem] leading-relaxed text-text-secondary">
+								Tú te encargas 100% de las ventas y el marketing; nosotros, de la infraestructura.
+							</p>
+						</div>
+					</div>
+				</article>
 			</div>
 
-			<div class="mk-stage p-6 sm:p-8">
-				<h3 class="font-display text-xl font-bold tracking-[-0.01em] text-text-primary sm:text-2xl">
-					Ecosistema Zero-Code
-				</h3>
-				<p class="mt-3 text-base leading-relaxed text-text-secondary">
-					Lanza tu tienda online en minutos sin tocar una sola línea de código. Toda la potencia de una tienda profesional, sin la complejidad técnica.
-				</p>
+			<div class="about-visual min-w-0 lg:col-span-5">
+				<div class="about-aura" aria-hidden="true"></div>
+
+				<svg class="about-orbits" viewBox="0 0 520 470" fill="none" aria-hidden="true" focusable="false">
+					<path class="about-orbit about-orbit--mint" d="M28 330C70 170 210 68 372 74"></path>
+					<path class="about-orbit about-orbit--violet" d="M178 452c126 18 260-44 314-166"></path>
+					<circle class="about-orbit-ring about-orbit-ring--mint" cx="402" cy="128" r="36" stroke-dasharray="118 108" transform="rotate(-38 402 128)"></circle>
+					<circle class="about-orbit-ring about-orbit-ring--violet" cx="402" cy="128" r="54" stroke-dasharray="96 244" transform="rotate(22 402 128)"></circle>
+					<g class="about-spark about-spark--mint"><circle cx="92" cy="176" r="7"></circle><circle cx="92" cy="176" r="2.4"></circle></g>
+					<g class="about-spark about-spark--violet"><circle cx="456" cy="344" r="8"></circle><circle cx="456" cy="344" r="2.6"></circle></g>
+					<g class="about-spark about-spark--mint"><circle cx="300" cy="424" r="6"></circle><circle cx="300" cy="424" r="2"></circle></g>
+				</svg>
+
+				<div class="about-art-wrap">
+					<Picture
+						src={cloudStorePanel}
+						formats={['avif', 'webp']}
+						fallbackFormat="webp"
+						width={1200}
+						widths={[480, 720, 960, 1200]}
+						sizes="(min-width: 1280px) 520px, (min-width: 1024px) 40vw, (min-width: 640px) 560px, 92vw"
+						alt=""
+						aria-hidden="true"
+						loading="lazy"
+						decoding="async"
+						class="about-art"
+					/>
+				</div>
 			</div>
 		</div>
 	</div>
 </section>
+
+<style>
+	/*
+	 * El aura decorativa sobresale del viewport. El clip es solo horizontal y cae
+	 * fuera de la pantalla, así que no recorta el halo visible ni el resplandor vertical.
+	 */
+	.about-section {
+		overflow-x: clip;
+	}
+
+	/* Bloques editoriales horizontales: icono en tile + texto. Sin fondo ni borde. */
+	.about-block-row {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+	}
+
+	.about-block-body {
+		min-width: 0;
+	}
+
+	.about-tile {
+		display: inline-flex;
+		flex: none;
+		align-items: center;
+		justify-content: center;
+		width: 4.25rem;
+		height: 4.25rem;
+		border: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+		border-radius: var(--radius-lg);
+	}
+
+	.about-tile-icon {
+		width: 1.625rem;
+		height: 1.625rem;
+	}
+
+	.about-tile--mint {
+		color: var(--mint-ink);
+		background-color: color-mix(in srgb, var(--primary-mint) 18%, var(--surface-raised));
+	}
+
+	.about-tile--violet {
+		color: var(--violet-ink);
+		background-color: color-mix(in srgb, var(--secondary-purple) 14%, var(--surface-raised));
+	}
+
+	.about-tile--amber {
+		color: var(--amber-ink);
+		background-color: color-mix(in srgb, var(--accent-star) 20%, var(--surface-raised));
+	}
+
+	.about-visual {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.about-aura {
+		position: absolute;
+		z-index: -2;
+		inset: -16% -12%;
+		pointer-events: none;
+		background:
+			radial-gradient(
+				52% 48% at 50% 50%,
+				color-mix(in srgb, var(--primary-mint) 15%, transparent),
+				color-mix(in srgb, var(--primary-mint) 10%, transparent) 38%,
+				color-mix(in srgb, var(--primary-mint) 4%, transparent) 70%,
+				transparent 96%
+			),
+			radial-gradient(
+				26% 26% at 72% 74%,
+				color-mix(in srgb, var(--secondary-purple) 15%, transparent),
+				color-mix(in srgb, var(--secondary-purple) 10%, transparent) 38%,
+				color-mix(in srgb, var(--secondary-purple) 4%, transparent) 70%,
+				transparent 96%
+			);
+	}
+
+	:global(:root:not([data-theme='dark'])) .about-aura {
+		opacity: 0.62;
+	}
+
+	/* En claro, el texto secundario usa su tono fuerte en todos los tamaños. */
+	:global(:root:not([data-theme='dark'])) .about-copy {
+		--color-text-secondary: var(--muted-strong);
+	}
+
+	.about-orbits {
+		position: absolute;
+		z-index: -1;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 100%;
+		height: 112%;
+		pointer-events: none;
+	}
+
+	.about-orbit {
+		fill: none;
+		stroke-width: 1;
+		stroke-linecap: round;
+	}
+
+	.about-orbit--mint {
+		stroke: color-mix(in srgb, var(--mint-ink) 36%, transparent);
+	}
+
+	.about-orbit--violet {
+		stroke: color-mix(in srgb, var(--violet-ink) 34%, transparent);
+	}
+
+	.about-orbit-ring {
+		fill: none;
+		stroke-width: 1;
+	}
+
+	.about-orbit-ring--mint {
+		stroke: color-mix(in srgb, var(--mint-ink) 28%, transparent);
+	}
+
+	.about-orbit-ring--violet {
+		stroke: color-mix(in srgb, var(--violet-ink) 24%, transparent);
+	}
+
+	.about-spark circle:first-child {
+		opacity: 0.1;
+	}
+
+	.about-spark circle:last-child {
+		opacity: 0.72;
+	}
+
+	.about-spark--mint circle {
+		fill: var(--mint-ink);
+	}
+
+	.about-spark--violet circle {
+		fill: var(--violet-ink);
+	}
+
+	.about-art-wrap {
+		position: relative;
+		z-index: 1;
+	}
+
+	.about-visual :global(picture) {
+		display: block;
+		width: 100%;
+	}
+
+	.about-visual :global(.about-art) {
+		display: block;
+		width: 100%;
+		max-width: 34rem;
+		height: auto;
+		margin-inline: auto;
+	}
+
+	@media (min-width: 640px) {
+		.about-block-row {
+			gap: 1.75rem;
+		}
+
+		.about-tile {
+			width: 4.5rem;
+			height: 4.5rem;
+		}
+
+		.about-aura {
+			inset: -12% -8%;
+		}
+
+		.about-orbits {
+			width: 88%;
+			height: 108%;
+		}
+	}
+
+	@media (min-width: 1024px) {
+		.about-aura {
+			inset: -16% -12%;
+		}
+
+		.about-orbits {
+			width: 112%;
+			height: 116%;
+		}
+
+		.about-visual :global(.about-art) {
+			width: 110%;
+			max-width: none;
+			margin-inline: 0;
+			margin-left: -5%;
+		}
+	}
+
+	@media (max-width: 639px) {
+		.about-aura {
+			inset: -10% -4%;
+		}
+
+		.about-orbit--violet {
+			display: none;
+		}
+	}
+</style>
